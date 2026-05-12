@@ -5,6 +5,9 @@ on:
   #   - cron: '30 12 * * *'  # 12:30 UTC = 07:30 America/Chicago
   workflow_dispatch: {}   # allows manual run from the GitHub UI
 
+permissions:
+  contents: read
+
 jobs:
   run:
     runs-on: ubuntu-latest
